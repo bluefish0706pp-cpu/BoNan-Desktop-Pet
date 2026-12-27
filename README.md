@@ -3,7 +3,7 @@
 <p align="center"><a href="#下载与安装"><b>下载与安装</b></a>　 · 　<a href="#和他们打个招呼">桌面互动</a>　 · 　<a href="#把这一刻留下来">动图随拍</a>　 · 　<a href="#写自己的小剧场">DIY 工坊</a></p>
 
 <table>
-<tr><td width="53%"><img src="assets/dance.gif" alt="波波和囡囡在桌面跳舞的五秒动图"></td>
+<tr><td width="53%"><img src="assets/dance.gif" alt="波波敲饭碗、囡囡拿着餐具喊开饭的五秒动图"></td>
 <td><h3>今天，谁会先出现？</h3>
 <p>也许是开蜗牛车来接你的囡囡，也许是敲着饭碗提醒你吃饭的波波。等你忙完抬起头，他们可能已经在桌角跳起了舞。</p>
 <p><b>87 幕故事</b>里藏着 <b>52 个小惊喜</b>。不用打卡，也不用赶着做任务。忙的时候，打开「暂时勿扰」就好。</p>
@@ -12,16 +12,13 @@
 
 <h2>下载与安装</h2>
 
-<p>打开本项目的 <b>Releases → v1.7.4 → Assets</b>，按电脑型号选一个 ZIP。首次安装可一并下载图文教程 <code>Installation.html</code>。</p>
-
+<p>按系统选一个 ZIP，解压一次即可。压缩包内附图文教程。也可以打开 <a href="https://github.com/bluefish0706pp-cpu/BoNan-Desktop-Pet/releases/tag/v1.7.5">完整下载页</a> 查看校验文件和 DIY 示例。</p>
 <table>
-<tr><th>你的电脑</th><th>选择这个文件</th></tr>
-<tr><td>Mac · Apple M 系列芯片</td><td><code>BoboNannan-1.7.4-Mac-Apple-Silicon.zip</code></td></tr>
-<tr><td>Mac · Intel 处理器</td><td><code>BoboNannan-1.7.4-Mac-Intel.zip</code></td></tr>
-<tr><td>Windows 10 / 11 · x64</td><td><code>BoboNannan-1.7.4-Windows-x64.zip</code></td></tr>
+<tr><th>你的电脑</th><th>点击下载 v1.7.5</th></tr>
+<tr><td>Mac · macOS 13 及以上</td><td><a href="https://github.com/bluefish0706pp-cpu/BoNan-Desktop-Pet/releases/download/v1.7.5/BoboNannan-1.7.5-Mac-Universal.zip"><b>下载 Mac 通用版</b> · Apple 芯片和 Intel</a></td></tr>
+<tr><td>Windows 10 / 11 · x64</td><td><a href="https://github.com/bluefish0706pp-cpu/BoNan-Desktop-Pet/releases/download/v1.7.5/BoboNannan-1.7.5-Windows-x64.zip"><b>下载 Windows 版</b> · x64</a></td></tr>
 </table>
-
-<p><b>Mac</b>　支持 macOS 13 及以上。在苹果菜单的「关于本机」里查看芯片。解压后，将 <code>BoboNannan.app</code> 拖入「应用程序」并打开。</p>
+<p><b>Mac</b>　解压后，将 <code>BoboNannan.app</code> 拖入「应用程序」并打开。</p>
 <p><b>Windows</b>　右键选择「全部解压」，保留整个文件夹，双击 <code>BoboNannan.exe</code>。升级前请先退出旧版。</p>
 <blockquote>本版本未经 Apple 公证或 Windows 商业签名。若系统提示风险，请先核实文件来源，保留系统安全保护。</blockquote>
 
@@ -33,9 +30,13 @@
 <tr><td>双击或长按后松手</td><td>讨一个抱抱。连点太多下，小心他们闹脾气。</td></tr>
 <tr><td>按住拖动</td><td>把他们挪到你喜欢的桌面角落。</td></tr>
 <tr><td>右键 → 看看小剧场</td><td>查触发条件、点播故事，或点 ☆ 把喜欢的形象加入日常轮换。</td></tr>
-<tr><td>右键 → 生活设置</td><td>改称呼、生日和作息，调整大小、音效与偶遇频率。所有时段按北京时间（UTC+8）运行。</td></tr>
+<tr><td>右键 → 生活设置</td><td>改称呼、生日和作息，调整大小、音效与偶遇频率。默认北京时间，可在「时区」中更改。</td></tr>
 </table>
 
+<h2>跟着你所在的城市过一天</h2>
+<p>右键桌宠 → 生活设置 → 时区。用中文或英文搜索城市，也可以点「电脑时区」选取当前系统时区，再点「保存设置」。例如把北京切换到纽约，原本的早上 9 点上班就按纽约早上 9 点提醒。</p>
+<p>城市时区会自动适配夏令时。选择固定 UTC 时差时，全年使用同一时差。生日、作息、小惊喜、DIY 和随拍时间都跟随所选时区。</p>
+<p align="center"><img src="assets/timezone.png" width="76%" alt="选择桌宠时区"></p>
 <h2>把这一刻留下来</h2>
 
 <p>在「家庭相册」顶部选 <b>静态 PNG、3 秒 GIF 或 5 秒 GIF</b>。按住 <kbd>Shift</kbd> 点角色，再到「随拍」查看。只保存桌宠和气泡，工作桌面不会入镜。</p>
@@ -58,4 +59,4 @@
 <details><summary>换电脑怎么带走相册和作品？</summary><p>在「生活设置 → 存档管理」导出存档，导入前先备份目标电脑的数据。随拍文件和工坊素材包要分别复制，设备之间不会自动同步。</p></details>
 
 <hr>
-<p align="center">波波和囡囡　·　桌面陪伴版 1.7.4　·　本仓库仅提供产品介绍与使用说明</p>
+<p align="center">波波和囡囡　·　桌面陪伴版 1.7.5　·　本仓库仅提供产品介绍与使用说明</p>
